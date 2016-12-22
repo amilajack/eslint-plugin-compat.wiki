@@ -12,4 +12,5 @@
 - [ ] Range aliases (ex. 'latest', 'modern', 'last two versions'), default: 'modern' (no IE, opera mini, last two versions)
 - [ ] Documentation of usage (ex. usages of polyfills)
 - [ ] Allow network requests to database for most recent updates. This way, plugin can update independently of database updates.
+### Release 3.0.0
 - [ ] Use configuration from `babel-preset-env` for targets
