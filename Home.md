@@ -1,8 +1,11 @@
 # Road Map
+### Release 1.0.0
 - [x] Caniuse support
 - [ ] Kangax Compat Table support
 - [ ] Descriptive Error messages (as shown in readme)
 - [ ] Better API coverage (ex. `fetch`, `TypedArray`'s)
+
+### Release 2.0.0
 - [ ] Browser range targeting (ex. `targets: ['chrome >= 50', 'safari 7']`)
 - [ ] Range predence (ex. `targets: ['latest', 'safari']`), default: 'modern'
 - [ ] Sane default targets
