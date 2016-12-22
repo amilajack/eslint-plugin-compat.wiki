@@ -3,7 +3,9 @@
 - [ ] Kangax Compat Table support
 - [ ] Descriptive Error messages (as shown in readme)
 - [ ] Sane default targets
-- [ ] Browser range targeting (ex. `targets: ['chrome >= 50']`)
-- [ ] Range aliases (ex. 'latest', 'modern'), default: 'modern'
+- [ ] Browser range targeting (ex. `targets: ['chrome >= 50', 'safari 7']`)
+- [ ] Range aliases (ex. 'latest', 'modern', 'last two versions'), default: 'modern' (no IE, opera mini, last two versions)
+- [ ] Range predence (ex. `targets: ['latest', 'safari']`), default: 'modern'
 - [ ] Better API coverage (ex. `fetch`, `TypedArray`'s)
 - [ ] Documentation of usage (ex. usages of polyfills)
+- [ ] Use configuration from `babel-preset-env` for targets
