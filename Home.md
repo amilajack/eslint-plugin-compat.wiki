@@ -3,11 +3,11 @@
 - [x] Caniuse support
 - [ ] Kangax Compat Table support
 - [ ] Descriptive Error messages (as shown in readme)
-- [ ] Better API coverage (ex. `fetch`, `TypedArray`'s)
+- [ ] Better API coverage (ex. `fetch`, `TypedArray`'s, `PaymentRequest`)
 
 ### Release 2.0.0
 - [ ] Browser range targeting (ex. `targets: ['chrome >= 50', 'safari 7']`)
-- [ ] Range predence (ex. `targets: ['latest', 'safari']`), default: 'modern'
+- [ ] Range precedence (ex. `targets: ['latest', 'safari']`), default: 'modern'
 - [ ] Sane default targets
 - [ ] Range aliases (ex. 'latest', 'modern', 'last two versions'), default: 'modern' (no IE, opera mini, last two versions)
 - [ ] Documentation of usage (ex. usages of polyfills)
