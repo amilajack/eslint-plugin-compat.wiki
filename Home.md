@@ -1,11 +1,10 @@
 # Road Map
-### Release 1.0.0
+### Release 1.0.0: Proof of Concept
 - [x] Caniuse support
 - [x] Descriptive Error messages (as shown in readme)
 - [x] Better API coverage (ex. `fetch`, `TypedArray`'s, `PaymentRequest`)
 
-### Release 2.0.0
-- [ ] Kangax Compat Table support (for babel coverage)
+### Release 2.0.0: Range targeting
 - [ ] Browser range targeting (ex. `targets: ['chrome >= 50', 'safari 7']`)
 - [ ] Range precedence (ex. `targets: ['latest', 'safari']`), default: 'modern'
 - [ ] Sane default targets
@@ -13,5 +12,6 @@
 - [ ] Documentation of usage (ex. usages of polyfills)
 - [ ] Allow network requests to database for most recent updates. This way, plugin can update independently of database updates.
 
-### Release 3.0.0
+### Release 3.0.0: Babel/browserlist integration
 - [ ] Use configuration from `babel-preset-env` for targets
+- [ ] Kangax Compat Table support (for babel coverage). If feature used not supported by babel, throw error
