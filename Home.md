@@ -2,7 +2,7 @@
 ### Release 1.0.0
 - [x] Caniuse support
 - [x] Descriptive Error messages (as shown in readme)
-- [ ] Better API coverage (ex. `fetch`, `TypedArray`'s, `PaymentRequest`)
+- [x] Better API coverage (ex. `fetch`, `TypedArray`'s, `PaymentRequest`)
 
 ### Release 2.0.0
 - [ ] Kangax Compat Table support (for babel coverage)
