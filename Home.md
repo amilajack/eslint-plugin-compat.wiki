@@ -5,6 +5,7 @@
 - [x] Better API coverage (ex. `fetch`, `TypedArray`'s, `PaymentRequest`)
 
 ### Release 2.0.0: Range targeting
+- [ ] Migrate to [https://github.com/MicrosoftEdge/APICatalogData](https://developer.microsoft.com/en-us/microsoft-edge/platform/catalog)
 - [ ] Browser range targeting (ex. `targets: ['chrome >= 50', 'safari 7']`)
 - [ ] Range precedence (ex. `targets: ['latest', 'safari']`), default: 'modern'
 - [ ] Sane default targets
