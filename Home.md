@@ -3,7 +3,7 @@
 - [x] Caniuse support
 - [x] Descriptive Error messages (as shown in readme)
 - [x] Better API coverage (ex. `fetch`, `TypedArray`'s, `PaymentRequest`)
-- [ ] `browserslist` integration
+- [x] `browserslist` integration
 - [x] Documentation of usage (ex. usages of polyfills)
 
 ### Release 2.0.0: Range targeting
