@@ -10,5 +10,5 @@
 - [ ] Migrate to [https://github.com/MicrosoftEdge/APICatalogData](https://developer.microsoft.com/en-us/microsoft-edge/platform/catalog) (waiting on [#5](https://github.com/MicrosoftEdge/APICatalogData/issues/5))
 
 ### Release 3.0.0: Babel/browserlist integration
-- [ ] Use configuration from `babel-preset-env` for targets
+- [ ] Integration with type systems (flow/typescript) for better static analysis insight
 - [ ] Kangax Compat Table support (for babel coverage). If feature used not supported by babel, throw error
