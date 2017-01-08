@@ -9,6 +9,7 @@
 ### Release 2.0.0: Range targeting
 - [ ] Migrate to [https://github.com/MicrosoftEdge/APICatalogData](https://developer.microsoft.com/en-us/microsoft-edge/platform/catalog) (waiting on [#5](https://github.com/MicrosoftEdge/APICatalogData/issues/5))
 - [ ] Determine is an API is polyfillable
+- [ ] Include mappings to spec name
 
 ### Release 3.0.0: Babel/browserlist integration
 - [ ] Integration with type systems (flow/typescript) for better static analysis insight
