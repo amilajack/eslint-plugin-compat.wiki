@@ -13,12 +13,12 @@ A solution to this is to leverage a type system like flowtype or typescript and 
 ```js
 let batteryIsCharging = false;
 
-navigator.getBattery().then(function(battery) {
+navigator.getBattery().then(battery => {
   batteryIsCharging = battery.charging;
 
   // Simple API checks won't do a good job of checking this
   // We need to know the types to validate this
-  battery.addEventListener('chargingchange', function() {
+  battery.addEventListener('chargingchange',() => {
     batteryIsCharging = battery.charging;
   });
 });
