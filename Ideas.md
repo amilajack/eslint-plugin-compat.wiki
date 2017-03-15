@@ -1,6 +1,6 @@
 Here's an example of a situations that cannot be linted properly at the moment:
 
-**Type Analysis**
+## Type Analysis
 ```js
 // Assume we're targeting Safari 8, which doesn't support the `fetch()` API
 const foo = window
@@ -9,7 +9,7 @@ foo.fetch('bar') // This can't be caught 😢
 
 A solution to this is to leverage a type system like flowtype or typescript and check if `foo` is a reference to the global `window` object.
 
-**Event Listeners/Callbacks**
+## Event Listeners/Callbacks
 ```js
 let batteryIsCharging = false;
 
