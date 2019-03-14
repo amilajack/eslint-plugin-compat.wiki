@@ -1,3 +1,5 @@
+**NOTE: This only works in `v2` of this plugin**
+
 1. Search the feature on [caniuse.com](http://www.caniuse.com).
 2. Get the link to the feature (click on the `#` icon)
 
