@@ -1,1 +1,1 @@
-test
+See https://github.com/amilajack/eslint-plugin-compat/wiki/Adding-polyfills-(v2)
