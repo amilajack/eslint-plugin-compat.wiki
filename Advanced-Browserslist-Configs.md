@@ -8,3 +8,14 @@ Use development and production configurations in `package.json`
   }
 }
 ```
+
+## Inline ESlint Config
+
+```jsonc
+{
+  // ...
+  "rules": {
+    "compat/compat": ["error", "defaults, not ie < 9"]
+  }
+}
+```
