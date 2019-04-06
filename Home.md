@@ -1,6 +1,7 @@
 # Road Map
 ### Release 1.0.0:
 - [x] Caniuse support
+- [x] [`mdn-browser-compat-data`](https://github.com/mdn/browser-compat-data) support
 - [x] Descriptive Error messages (as shown in readme)
 - [x] Better API coverage (ex. `fetch`, `TypedArray`'s, `PaymentRequest`)
 - [x] `browserslist` integration
