@@ -7,8 +7,8 @@
 - [x] Documentation of usage (ex. usages of polyfills)
 
 ### Release 2.0.0: Range targeting
-- [ ] #26: RFC: Allow Duck-typing checks for testing if supported
-- [ ] Migrate to [compat-db](https://www.github.com/amilajack/compat-db)
+- [ ] [#26](https://github.com/amilajack/eslint-plugin-compat/issues/26): Allow Duck-typing checks for conditional API compat logic
+- [ ] Integrate [compat-db](https://www.github.com/amilajack/compat-db)
 
 ### Release 3.0.0: Babel/browserlist integration
 - [ ] Integration with type systems (flow/typescript) for better static analysis insight
