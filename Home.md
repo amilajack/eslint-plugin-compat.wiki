@@ -9,10 +9,10 @@
 ### Release 2.0.0: Range targeting
 - [ ] #26: RFC: Allow Duck-typing checks for testing if supported
 - [ ] Migrate to [compat-db](https://www.github.com/amilajack/compat-db)
-- [ ] Add support for syntax feature detection, ex. arrow fn's not supported in IE, etc
 
 ### Release 3.0.0: Babel/browserlist integration
 - [ ] Integration with type systems (flow/typescript) for better static analysis insight
 - [ ] Kangax Compat Table support (for babel coverage). If feature used not supported by babel, throw error
 - [ ] #61: Prevent the usage of experimental API's
 - [ ] Allow `development` and `production` rules. (ex. `compat/production: 2, compat/development: 1`) will cause eslint to warn when using unsupported api's in development `broweserlist` targets.
+- [ ] Add support for syntax feature detection, ex. arrow fn's not supported in IE, etc
