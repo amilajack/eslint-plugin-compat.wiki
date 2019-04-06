@@ -1,5 +1,5 @@
 # Road Map
-### Release 1.0.0: Proof of Concept
+### Release 1.0.0:
 - [x] Caniuse support
 - [x] Descriptive Error messages (as shown in readme)
 - [x] Better API coverage (ex. `fetch`, `TypedArray`'s, `PaymentRequest`)
