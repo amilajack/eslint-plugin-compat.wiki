@@ -1,6 +1,6 @@
 If you want to add custom compatibility records, do the following:
 
-```js
+```ts
 type Record = {
   // Same as the protoChainId
   name: string,
